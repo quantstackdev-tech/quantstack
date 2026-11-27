@@ -25,7 +25,6 @@ jupyter lab Backtest_Report_Explained.ipynb     # Restart & Run All
 
 No market data or account is needed. The last section runs the report on a real trade log from the breakout audit; if `strategy8_trades.csv` and `strategy8_equity.csv` sit next to the notebook it uses them, otherwise it prints a message and skips that cell.
 
-Parts 3–6 appear on the channel as they are released.
 
 ## Corrections log
 
