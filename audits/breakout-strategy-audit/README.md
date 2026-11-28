@@ -22,9 +22,11 @@ Every number the video quotes is printed in the **Findings + receipts** cell (Se
 ```bash
 cd audits/breakout-strategy-audit
 pip install -r requirements.txt
-cp .env.example .env        # fill in your OANDA practice token and account id
+cp .env.example .env        # fill in your OANDA practice token and account id (see below)
 jupyter lab Breakout_Strategy_Framework.ipynb
 ```
+
+**You need a free OANDA practice account** to get an API token and account id; practice data is enough to run this.
 
 **Data is not included.** The notebook downloads price history through OANDA's API and caches it to `data_cache/` on your machine (git-ignored). Results depend on the data window, so yours can differ slightly from the saved run, whose outputs are visible in the notebook.
 
@@ -32,7 +34,7 @@ To run a different strategy, set `ACTIVE_VARIANT` in Section 9d. To compare all 
 
 ## Exporting the trade log
 
-Section 17 writes `strategy8_trades.csv` and `strategy8_equity.csv`. The `tutorials/backtest-report-explained` notebook reads them in its last section.
+Section 17 writes `strategy8_trades.csv` and `strategy8_equity.csv`. The `tutorials/How-to-Read-a-Backtest-Report` notebook reads them in its last section.
 
 ## Corrections log
 
