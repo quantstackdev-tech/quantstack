@@ -19,7 +19,8 @@ Each audit is one video, tested in Python with real costs. A new row is added he
 
 | Playlist | Video | Status |
 |---|---|---|
-| **Trading Strategy Audits (Python Backtests)** | T3-01 · Seven breakout strategies compared ([code](audits/breakout-strategy-audit/Breakout_Strategy_Framework.ipynb)) | [Watch the video](https://www.youtube.com/watch?v=OBccM0x5CHg) |
+| **Trading Strategy Audits (Python Backtests)** | Seven breakout strategies compared ([code](audits/breakout-strategy-audit/Breakout_Strategy_Framework.ipynb)) | [Watch the video](https://www.youtube.com/watch?v=OBccM0x5CHg) |
+| **Trading Strategy Audits (Python Backtests)** | Eleven EMA strategies compared ([code]( )) | [Watch the video]( ) |
 
 ### Tutorials
 
