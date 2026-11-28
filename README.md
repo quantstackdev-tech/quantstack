@@ -23,7 +23,7 @@ Each audit is one video, tested in Python with real costs. A new row is added he
 
 ### Tutorials
 
-Each playlist, the series inside it, and where each series stands, in viewing order. Published series link to their YouTube playlist; the rest say "In production" or "Coming soon" (0 of 45 series fully published, 5 of 562 videos).
+Each playlist, the series inside it, and where each series stands, in viewing order. Published series link to their YouTube playlist; the rest say "In production" or "Coming soon" (1 of 45 series fully published, 11 of 562 videos).
 
 | Playlist | Series | Status |
 |---|---|---|
@@ -31,9 +31,9 @@ Each playlist, the series inside it, and where each series stands, in viewing or
 |  | **S011** Jupyter Explained ([code](tutorials/Jupyter-Explained/Jupyter_Explained.ipynb)) | [Watch the playlist](https://www.youtube.com/playlist?list=PLcFibiO3ulfY) |
 |  | **S012** Python Basics From Zero | In production |
 |  | **S020** Markets 101 | In production |
-|  | **S021** Brokers, Orders and Costs | Coming soon |
-|  | **S022** Reading Charts From Zero | Coming soon |
-|  | **S023** Why Most Traders Lose | Coming soon |
+|  | **S021** Brokers, Orders and Costs | In production |
+|  | **S022** Reading Charts From Zero | In production |
+|  | **S023** Why Most Traders Lose | In production |
 |  | **S024** MetaTrader 5 Basics | Coming soon |
 |  | **S025** Trade Accounting by Hand | Coming soon |
 | **Python and Data**<br>Python and Data for Traders | **S013** Python Intermediate | Coming soon |
@@ -76,15 +76,14 @@ Each playlist, the series inside it, and where each series stands, in viewing or
 ## How the repo is organised
 
 ```
-audits/        strategy audits, one folder per tier, one folder per audit inside it
-tutorials/     concept and coding series, grouped by YouTube home-tab section
+audits/        strategy audits, one folder per audit
+tutorials/     concept and coding series, one folder per series
 checkpoints/   projects you build alone at the end of a stage   (created when the first one ships)
 capstones/     complete systems, judged honestly                (created when the first one ships)
 failure-files/ short experiments that test popular claims       (created when the first one ships)
-docs/          conventions for naming and project folders
 ```
 
-Folder names start with the roadmap ID (`s051-`, `t3-01-`), so a series ID in the table leads straight to its code. The numbers inside `tutorials/` match the channel's home-tab sections. Naming rules are in [docs/CONVENTIONS.md](docs/CONVENTIONS.md).
+Folder names say what is inside (for example `breakout-strategy-audit`), and each folder's README names the video or series ID, so a row in the tables above leads straight to its code.
 
 Each project folder is self-contained: its own README, `requirements.txt` and notebook. Run it from inside that folder.
 
