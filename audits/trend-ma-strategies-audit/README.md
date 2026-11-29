@@ -6,7 +6,7 @@ Eleven EMA strategies, one engine, real costs. Five come from two YouTube channe
 - next-bar-open fills, measured spread, slippage and commission (`EXECUTION_MODE = "production"`)
 - 1% risk per trade, a ruin floor, random-entry baselines, a holdout and bootstrap checks
 
-**Video:** coming soon (the link is added here when it is published).
+**Video:** https://youtu.be/BVYCRsxZdT4
 
 ## Headline
 
