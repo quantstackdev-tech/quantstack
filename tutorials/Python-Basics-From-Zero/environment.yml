@@ -1,0 +1,6 @@
+name: python-basics
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10
+  - jupyterlab>=4.2
