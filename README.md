@@ -28,9 +28,9 @@ Each playlist, the series inside it, and where each series stands, in viewing or
 
 | Playlist | Series | Status |
 |---|---|---|
-| **Foundations**<br>Start Here: Algorithmic Trading Foundations | **S001** Start Here | In production |
+| **Foundations**<br>Start Here: Algorithmic Trading Foundations | **S001** Start Here | [Watch the video](https://youtu.be/VOE-2XoBbiw) |
 |  | **S011** Jupyter Explained ([code](tutorials/Jupyter-Explained/Jupyter_Explained.ipynb)) | [Watch the playlist](https://www.youtube.com/playlist?list=PLcFibiO3ulfY) |
-|  | **S012** Python Basics From Zero | In production |
+|  | **S012** Python Basics From Zero | [Watch the playlist](https://www.youtube.com/playlist?list=PLbvAYMR26LH0) |
 |  | **S020** Markets 101 | In production |
 |  | **S021** Brokers, Orders and Costs | In production |
 |  | **S022** Reading Charts From Zero | In production |
