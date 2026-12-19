@@ -24,7 +24,7 @@ Each audit is one video, tested in Python with real costs. A new row is added he
 
 ### Tutorials
 
-Each playlist, the series inside it, and where each series stands, in viewing order. Published series link to their YouTube playlist; the rest say "In production" or "Coming soon" (1 of 44 series fully published, 11 of 533 videos).
+Each playlist, the series inside it, and where each series stands, in viewing order. Published series link to their YouTube playlist; the rest say "In production" or "Coming soon".
 
 #### Core track
 
