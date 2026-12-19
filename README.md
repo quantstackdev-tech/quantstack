@@ -5,7 +5,7 @@
 
 **Channel:** https://www.youtube.com/@QuantStackDev
 
-**New to algorithmic trading?** Start with *Start Here: Algorithmic Trading From Zero* (coming soon), then follow the [tutorials table](#tutorials) from the first row to the last.
+**New to algorithmic trading?** Start with [*What Algorithmic Trading Is, and Isn't*](https://youtu.be/VOE-2XoBbiw), then follow the [tutorials table](#tutorials) from the first row to the last.
 
 **Want to see strategies tested?** Go to the [strategy audits](#strategy-audits).
 
@@ -20,11 +20,11 @@ Each audit is one video, tested in Python with real costs. A new row is added he
 | Playlist | Video | Status |
 |---|---|---|
 | **Trading Strategy Audits (Python Backtests)** | Seven breakout strategies compared ([code](audits/breakout-strategy-audit/Breakout_Strategy_Framework.ipynb)) | [Watch the video](https://www.youtube.com/watch?v=OBccM0x5CHg) |
-| **Trading Strategy Audits (Python Backtests)** | Eleven EMA strategies compared ([code](audits/trend-ma-strategies-audit/Trend_MA_Strategy_Framework.ipynb )) | [Watch the video](https://youtu.be/BVYCRsxZdT4) |
+| **Trading Strategy Audits (Python Backtests)** | Eleven EMA strategies compared ([code](audits/trend-ma-strategies-audit/Trend_MA_Strategy_Framework.ipynb)) | [Watch the video](https://youtu.be/BVYCRsxZdT4) |
 
 ### Tutorials
 
-Each playlist, the series inside it, and where each series stands, in viewing order. Published series link to their YouTube playlist; the rest say "In production" or "Coming soon" (1 of 45 series fully published, 11 of 562 videos).
+Each playlist, the series inside it, and where each series stands, in viewing order. Published series link to their YouTube playlist; the rest say "In production" or "Coming soon" (1 of 44 series fully published, 11 of 533 videos).
 
 | Playlist | Series | Status |
 |---|---|---|
@@ -35,15 +35,14 @@ Each playlist, the series inside it, and where each series stands, in viewing or
 |  | **S021** Brokers, Orders and Costs | In production |
 |  | **S022** Reading Charts From Zero | In production |
 |  | **S023** Why Most Traders Lose | In production |
-|  | **S024** MetaTrader 5 Basics | Coming soon |
 |  | **S025** Trade Accounting by Hand | Coming soon |
-| **Python and Data**<br>Python and Data for Traders | **S013** Python Intermediate | Coming soon |
+| **Python and Data**<br>Python and Data for Traders | **S013** Python Intermediate | In production |
 |  | **S014** NumPy for Finance | Coming soon |
 |  | **S015** pandas for Traders | Coming soon |
 |  | **S016** Charts for Traders (matplotlib and plotly) | Coming soon |
 |  | **S040** Market Data Done Right | Coming soon |
+|  | **S046** Broker API: Connect and Get Data | Coming soon |
 |  | **S045** FX Data and Costs in Code | Coming soon |
-|  | **S017** Git and GitHub for Traders | Coming soon |
 | **Maths and Statistics**<br>Maths and Statistics for Quant Traders | **S030** Maths You Need: Algebra to Calculus | Coming soon |
 |  | **S031** Probability From Zero | Coming soon |
 |  | **S032** Statistics for Traders | Coming soon |
@@ -55,24 +54,24 @@ Each playlist, the series inside it, and where each series stands, in viewing or
 |  | **S052** Backtest Pitfalls | Coming soon |
 |  | **S054** Metrics Deep Dive | Coming soon |
 |  | **S051** Backtest Report Explained ([code](tutorials/How-to-Read-a-Backtest-Report/Backtest_Report_Explained.ipynb)) | [Watch the playlist](https://www.youtube.com/playlist?list=PLJbtokAJz9KY) |
+|  | **S057** Trade Management in Code | Coming soon |
 | **Validation, Risk and Portfolios**<br>Is It Real? Validation, Risk and Portfolios | **S070** Is It Real? Validation and Overfitting | Coming soon |
 |  | **S071** Edge, Expectancy and Sample Size | Coming soon |
 |  | **S072** Robustness Testing Toolkit | Coming soon |
-|  | **S073** Honest Verdicts: Putting a Number on Luck | Coming soon |
+|  | **S073** Strategy Research: Idea to Verdict | Coming soon |
+|  | **S074** Auditing a Strategy You Found Online | Coming soon |
+|  | **S075** Filters in Code | Coming soon |
 |  | **S080** Risk Management Fundamentals | Coming soon |
 |  | **S081** Position Sizing | Coming soon |
 |  | **S082** Drawdown and Ruin Simulation | Coming soon |
 |  | **S090** Portfolios of Strategies | Coming soon |
-| **Live Trading and Engineering**<br>Live Trading and Trading System Engineering | **S100** Going Live with MT5 and Python | Coming soon |
+| **Live Trading and Engineering**<br>Live Trading and Trading System Engineering | **S103** Broker API: Trade on a Demo Account | Coming soon |
 |  | **S101** Execution Quality and Slippage | Coming soon |
 |  | **S102** Trading System Operations | Coming soon |
 | **Machine Learning**<br>Machine Learning for Trading, Honestly Tested | **S110** Machine Learning From Zero | Coming soon |
 |  | **S111** ML for Trading: Foundations | Coming soon |
 |  | **S115** Model Validation for Finance | Coming soon |
 |  | **S112** Meta-Labeling and ML Filters | Coming soon |
-| **Capstones**<br>Capstones: Build a Complete System | **S180** Capstone 1: A Simple, Honest System | Coming soon |
-|  | **S181** Capstone 2: A Validated Rule-Based System | Coming soon |
-| **Failure Files and Shorts**<br>Failure Files | **S190** Failure Files | Coming soon |
 
 ## How the repo is organised
 
@@ -80,8 +79,6 @@ Each playlist, the series inside it, and where each series stands, in viewing or
 audits/        strategy audits, one folder per audit
 tutorials/     concept and coding series, one folder per series
 checkpoints/   projects you build alone at the end of a stage   (created when the first one ships)
-capstones/     complete systems, judged honestly                (created when the first one ships)
-failure-files/ short experiments that test popular claims       (created when the first one ships)
 ```
 
 Folder names say what is inside (for example `breakout-strategy-audit`), and each folder's README names the video or series ID, so a row in the tables above leads straight to its code.
