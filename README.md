@@ -5,13 +5,13 @@
 
 **Channel:** https://www.youtube.com/@QuantStackDev
 
-**New to algorithmic trading?** Start with [*What Algorithmic Trading Is, and Isn't*](https://youtu.be/VOE-2XoBbiw), then follow the [tutorials table](#tutorials) from the first row to the last.
+**New to algorithmic trading?** Start with [*What Algorithmic Trading Is, and Isn't*](https://youtu.be/VOE-2XoBbiw), then follow the [Core tutorials table](#tutorials) from the first row to the last.
 
 **Want to see strategies tested?** Go to the [strategy audits](#strategy-audits).
 
 ## Table of contents
 
-Coming soon means planned, not promised. A "code" link appears only when the folder exists. The tutorials table lists the Core track only.
+Coming soon means planned, not promised. A "code" link appears only when the folder exists. The first tutorials table is the Core track; the second lists optional depth.
 
 ### Strategy audits
 
@@ -25,6 +25,10 @@ Each audit is one video, tested in Python with real costs. A new row is added he
 ### Tutorials
 
 Each playlist, the series inside it, and where each series stands, in viewing order. Published series link to their YouTube playlist; the rest say "In production" or "Coming soon" (1 of 44 series fully published, 11 of 533 videos).
+
+#### Core track
+
+Follow these in order. This is the path from zero to a tested, demo-traded system.
 
 | Playlist | Series | Status |
 |---|---|---|
@@ -72,6 +76,47 @@ Each playlist, the series inside it, and where each series stands, in viewing or
 |  | **S111** ML for Trading: Foundations | Coming soon |
 |  | **S115** Model Validation for Finance | Coming soon |
 |  | **S112** Meta-Labeling and ML Filters | Coming soon |
+
+#### Optional depth: Extended and Specialist
+
+Not needed for the Core path. These series go deeper on data, risk, machine learning, deep learning, advanced strategies and engineering. Extended series are broad optional topics; Specialist series are narrow and advanced.
+
+| Playlist | Series | Track | Status |
+|---|---|---|---|
+| **Python and Data**<br>Python and Data for Traders | **S041** Tick and Order-Book Data | Extended | Coming soon |
+|  | **S042** Fundamental and Macro Data | Extended | Coming soon |
+|  | **S044** Data Engineering for Research | Extended | Coming soon |
+| **Maths and Statistics**<br>Maths and Statistics for Quant Traders | **S033** Linear Algebra for Quants | Extended | Coming soon |
+|  | **S034** Calculus and Optimisation for Quants | Extended | Coming soon |
+| **Validation, Risk and Portfolios**<br>Is It Real? Validation, Risk and Portfolios | **S076** Price Action Concepts in Code | Extended | Coming soon |
+|  | **S083** Portfolio Risk and Correlation | Extended | Coming soon |
+|  | **S092** One Account, Many Strategies | Extended | Coming soon |
+|  | **S091** Multi-Asset and Cross-Sectional Systems | Extended | Coming soon |
+| **Live Trading and Engineering**<br>Live Trading and Trading System Engineering | **S104** Records, Tax and Rules (Overview) | Extended | Coming soon |
+|  | **S160** Python Performance and Scaling | Extended | Coming soon |
+|  | **S162** Testing and Quality for Trading Systems | Extended | Coming soon |
+|  | **S163** Monitoring and MLOps for Trading | Extended | Coming soon |
+|  | **S164** Architecture of a Trading System | Extended | Coming soon |
+| **Machine Learning**<br>Machine Learning for Trading, Honestly Tested | **S114** Feature Engineering Library | Extended | Coming soon |
+|  | **S113** Regimes and Volatility Models | Extended | Coming soon |
+|  | **S116** Ensembles and Model Selection | Extended | Coming soon |
+|  | **S117** Explainability and Diagnostics | Extended | Coming soon |
+| **Deep Learning, RL and AI**<br>Deep Learning, Reinforcement Learning and AI for Trading | **S120** Neural Networks From Zero | Extended | Coming soon |
+|  | **S121** Deep Learning for Time Series | Extended | Coming soon |
+|  | **S122** Representation and Self-Supervised Learning | Specialist | Coming soon |
+|  | **S123** Bayesian and Probabilistic Models | Specialist | Coming soon |
+|  | **S130** Reinforcement Learning From Zero | Extended | Coming soon |
+|  | **S131** Reinforcement Learning for Trading | Extended | Coming soon |
+|  | **S140** NLP From Zero | Extended | Coming soon |
+|  | **S141** LLMs for Quant Research | Extended | Coming soon |
+|  | **S142** AI Agents for Research Automation | Specialist | Coming soon |
+| **Advanced and Professional**<br>Advanced Quant Topics and Professional Practice | **S150** Statistical Arbitrage and Pairs Trading | Specialist | Coming soon |
+|  | **S153** Market Microstructure | Specialist | Coming soon |
+|  | **S157** Macro and Rates Systems | Specialist | Coming soon |
+|  | **S158** Event-Driven and News Trading | Specialist | Coming soon |
+|  | **S159** Causal Inference and Experiments for Quants | Specialist | Coming soon |
+|  | **S170** Research Process Like a Professional | Extended | Coming soon |
+|  | **S171** Psychology and Decision Quality | Extended | Coming soon |
 
 ## How the repo is organised
 
