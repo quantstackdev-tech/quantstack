@@ -34,7 +34,7 @@ Follow these in order. This is the path from zero to a tested, demo-traded syste
 |---|---|---|
 | **Foundations**<br>Start Here: Algorithmic Trading Foundations | **S001** Start Here | [Watch the video](https://youtu.be/VOE-2XoBbiw) |
 |  | **S011** Jupyter Explained ([code](tutorials/Jupyter-Explained/Jupyter_Explained.ipynb)) | [Watch the playlist](https://www.youtube.com/playlist?list=PLcFibiO3ulfY) |
-|  | **S012** Python for Traders From Zero ([code](tutorials/Python-Basics-From-Zero/Python_Basics_From_Zero_v3.ipynb)) | [Watch the playlist](https://www.youtube.com/playlist?list=PLbvAYMR26LH0) |
+|  | **S012** Python for Traders From Zero ([code](tutorials/Python_for_Traders_From_Zero/Python_for_Traders_From_Zero.ipynb)) | [Watch the playlist](https://www.youtube.com/playlist?list=PLbvAYMR26LH0) |
 |  | **S020** Markets 101 | In production |
 |  | **S021** Brokers, Orders and Costs | In production |
 |  | **S022** Reading Charts From Zero | In production |
